@@ -1,0 +1,103 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: "Roboto", sans-serif;
+    height: 100vh;
+}
+.test{
+    text-align: center;
+    padding:  40px 0;
+    
+}
+.test h1{
+    font-size: 35px; ;
+}
+.container-us{
+    display:flex;
+    justify-content: space-between;
+    margin-bottom: 60px;
+}
+.card-us{
+    flex: 1; 
+    text-align: center; 
+}
+.card-us img{
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+.card-us h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+.card-us p {
+    font-size: 14px;
+    line-height: 1.5;
+    margin-right: 21px;
+    margin-left: 21px;
+}
+.conclusion{
+    background-color: white;
+    width: 600px;
+    border: 1px solid white;
+    border-radius: 12px;
+    text-align: center;
+    padding: 20px;
+    margin: 0 auto 60px auto; 
+}
+#p1{
+    color: blue;
+}
+.main-footer {
+    background-color: black;
+    padding: 30px 40px;
+    margin-top: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px 20px;
+}
+
+.name-group {
+    flex: 0 0 calc((100% - 60px) / 4);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    color: blueviolet;
+}
+
+.name-group h3 {
+    margin: 0;
+    font-size: 16px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 10px;
+}
+
+.icon-circle {
+    width: 30px;
+    height: 30px;
+    background-color: rgba(255, 255, 255, 0.15);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    color: white;
+}
+.icon-circle:hover {
+    background-color: white;
+    color: #0077b6;
+    transform: translateY(-3px);
+}

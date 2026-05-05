@@ -1,0 +1,289 @@
+body {
+    margin: 0;
+    font-family: "Roboto", sans-serif;
+}
+.header {
+    background-color: #580058;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 50px;
+    height: 70px;
+}
+.logo {
+    width: 90px;
+}
+.header-link {
+    display: flex;
+    align-items: center;
+}
+.header-link a {
+    color: white;
+    padding: 0 25px;
+    text-decoration: none;
+    border-radius: 15px;
+}
+.header-link a:hover {
+    background-color: #8040bf;
+}
+.button {
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 5px 15px;
+    border-radius: 15px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.3s;
+    text-decoration: none;
+}
+.button:hover {
+    background-color: #c300ff;
+    transform: scale(1.05);
+}
+.landing-page {
+    background: #580058;
+    display: flex;
+    justify-content: space-between;
+    padding: 25px 50px;
+    align-items: center;
+    color: white;
+    border-radius: 0 0 50px 50px;
+}
+.landing-page-search {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.landing-page-left-section {
+    width: 500px;
+}
+.landing-page-search input {
+    border-radius: 50px;
+    border: none;
+    outline: none;
+    width: 100%;
+    height: 45px;
+    padding: 0 10px;
+}
+.landing-page-search button {
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 20px;
+    height: 45px;
+    width: 100px;
+    border-radius: 50px;
+    background-color: red;
+    border: none;
+    cursor: pointer;
+}
+.landing-page-search button:hover {
+    background-color: #8040bf;
+}
+.landing-page-image-container img {
+    border-radius: 30px;
+    width: 350px;
+    height: 400px;
+}
+.trending-container {
+    padding: 25px 50px;
+}
+.trending-header {
+    color: #580058;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.trending-header h1 {
+    margin-top: 0;
+    text-shadow: 0 0 3px #ff0000, 0 0 5px #0000ff;
+}
+.cards {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+.card {
+    width: 300px;
+    background-color: #EEEEEE;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: 0.3s ease;
+}
+.card:hover {
+    transform: translateY(-10px);
+}
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+.card-information {
+    background-color: #580058;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 25px;
+    border-radius: 0 0 10px 10px;
+}
+.landing-store {
+    text-align: center;
+    padding: 25px 50px;
+    color: #580058;
+}
+.games {
+    display: flex;
+    justify-content: space-between;
+    padding: 25px 50px;
+    gap: 10px;
+}
+.game {
+    animation: fadeIn 1s forwards;
+    width: 300px;
+    background-color: #EEEEEE;
+    border-radius: 20px;
+    overflow: hidden;
+}
+.game img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+.game-information {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 25px;
+    background-color: #580058;
+    color: white;
+}
+.hor {
+    height: 3px;
+    background-color: #580058;
+}
+.main-footer {
+    background-color: black;
+    padding: 30px 40px;
+    margin-top: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px 20px;
+}
+.name-group {
+    flex: 0 0 calc((100% - 60px) / 4);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    color: blueviolet;
+}
+.name-group h3 {
+    margin: 0;
+    font-size: 16px;
+}
+.social-icons {
+    display: flex;
+    gap: 10px;
+}
+.icon-circle {
+    width: 30px;
+    height: 30px;
+    background-color: rgba(255, 255, 255, 0.15);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    color: white;
+}
+.icon-circle:hover {
+    background-color: white;
+    color: #0077b6;
+    transform: translateY(-3px);
+}
+@keyframes fadeIn {
+    0% { opacity: 0; transform: translateY(20px); }
+    100% { opacity: 1; transform: translateY(0px); }
+}
+body.darkmode {
+    background-color: #0b0b1a; 
+    color: white;
+}
+body.darkmode .header {
+    position: fixed;
+    left: 0;
+    top: 0;
+    height: 100vh;
+    width: 240px; 
+    flex-direction: column;
+    justify-content: flex-start;
+    padding: 40px 0;
+    border-radius: 0;
+    z-index: 1000;
+}
+body.darkmode .header-link {
+    flex-direction: column;
+    width: 100%;
+    gap: 15px;
+    margin-top: 20px;
+}
+body.darkmode .landing-page, 
+body.darkmode .trending-container, 
+body.darkmode .landing-store,
+body.darkmode .games,
+body.darkmode .main-footer,
+body.darkmode .hor,
+body.darkmode .news-container,
+body.darkmode .about-section,
+body.darkmode .compare-section,
+body.darkmode .container-us,
+body.darkmode .news-grid-section,
+body.darkmode .compare-container {
+    margin-left: 240px !important; 
+    width: calc(100% - 240px) !important;
+    box-sizing: border-box;
+    padding-left: 40px; 
+    padding-right: 40px;
+    transition: all 0.3s ease;
+}
+body.darkmode .cards, 
+body.darkmode .games,
+body.darkmode .container-us,
+body.darkmode .news-grid-section {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center; 
+    gap: 20px;
+}
+body.darkmode .card, 
+body.darkmode .game,
+body.darkmode .card-us {
+    flex: 0 1 280px; 
+    background-color: #1a1a2e;
+}
+body.darkmode #theme-switch {
+    margin-top: auto;
+    margin-bottom: 20px;
+    background: #580058;
+    border: 1px solid white;
+    border-radius: 50%;
+    padding: 10px;
+    cursor: pointer;
+    align-self: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+body.darkmode .icon-moon { display: none; }
+body.darkmode .icon-sun { display: block; fill: white; width: 24px; }
+body.darkmode .trending-header h1 { color: white; }
+body.darkmode .landing-store h1 { color: white; }
